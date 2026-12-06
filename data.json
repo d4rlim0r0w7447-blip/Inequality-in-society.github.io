@@ -1,0 +1,115 @@
+{
+  "brand": {
+    "name": "INEQUALITY IN SOCIETY",
+    "shortName": "INEQUALITY IN SOC",
+    "handle": "@inequality.in.soc",
+    "tiktokUrl": "https://vm.tiktok.com/ZS95fss2Vg71w-XveMX/",
+    "tagline": "Streetwear, business and divertissement",
+    "subTagline": "+241 Z'ESPRITS • DISPONIBLE À LIBREVILLE",
+    "whatsapp": "066329505",
+    "whatsappFull": "241066329505",
+    "location": "Libreville, Gabon",
+    "manifesto": "Nous vivons dans une société qui nous classe, nous hiérarchise, nous définit. Refuser d'être prisonnier, c'est déjà affirmer quelque chose."
+  },
+  "heroImage": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=80",
+  "products": [
+    {
+      "id": 1,
+      "name": "T-Shirt Oversize 'Signature Red' (Blanc)",
+      "price": 15000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Best-Seller LBV",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "Coton épais 240g, coupe boxy oversize. Logo frontal rouge sang et typographie gothique dans le dos."
+    },
+    {
+      "id": 2,
+      "name": "T-Shirt Oversize 'Shadow +241' (Noir)",
+      "price": 15000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Drop 01",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1507152832244-10d45c7eda57?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["M", "L", "XL", "XXL"],
+      "description": "Noir profond, sérigraphie haute densité résistante aux lavages. L'essence même du streetwear gabonais."
+    },
+    {
+      "id": 3,
+      "name": "T-Shirt Crop & Street 'Z'Esprits' (Blanc)",
+      "price": 14000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Édition Limitée",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1523824921871-d6f1a15151f1?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["S", "M", "L"],
+      "description": "Coupe urbaine polyvalente portée par nos égéries à Libreville. Finitions col côtelé renforcé."
+    },
+    {
+      "id": 4,
+      "name": "Short Cargo Streetwear Noir",
+      "price": 12000,
+      "currency": "XAF",
+      "category": "Shorts",
+      "badge": "Nouveau",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["M", "L", "XL"],
+      "description": "Short ample aux genoux avec poches latérales et cordon de serrage robuste."
+    },
+    {
+      "id": 5,
+      "name": "Ensemble Duo 'Black & White' (2 T-Shirts)",
+      "price": 27000,
+      "currency": "XAF",
+      "category": "Packs",
+      "badge": "Offre Duo",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["S/M", "M/L", "L/XL"],
+      "description": "Le pack complet : 1 T-shirt Blanc Signature + 1 T-shirt Noir Shadow à tarif préférentiel."
+    },
+    {
+      "id": 6,
+      "name": "Hoodie Heavyweight '+241 Couronne'",
+      "price": 25000,
+      "currency": "XAF",
+      "category": "Sweats",
+      "badge": "Bientôt",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80",
+      "sizes": ["M", "L", "XL", "XXL"],
+      "description": "Molleton gratté ultra-confortable avec l'emblème couronné +241 brodé sur la poitrine."
+    }
+  ],
+  "tiktokVideos": [
+    {
+      "title": "Drop Officiel Disponible à LBV",
+      "views": "332 vues",
+      "tag": "Lookbook",
+      "cover": "https://images.unsplash.com/photo-1523824921871-d6f1a15151f1?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "title": "Art School Bonjour Libreville - Le Manifeste",
+      "views": "165 vues",
+      "tag": "Culture",
+      "cover": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "title": "Black & White Street Vibes",
+      "views": "146 vues",
+      "tag": "Trend",
+      "cover": "https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "title": "241 Abonne-toi ! Freestyle & Mouvement",
+      "views": "144 vues",
+      "tag": "Danse & Challenge",
+      "cover": "https://images.unsplash.com/photo-1507152832244-10d45c7eda57?auto=format&fit=crop&w=600&q=80"
+    }
+  ]
+}
