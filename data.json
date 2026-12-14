@@ -1,0 +1,115 @@
+{
+  "brand": {
+    "name": "INEQUALITY IN SOCIETY",
+    "shortName": "INEQUALITY IN SOC",
+    "handle": "@inequality.in.soc",
+    "tiktokUrl": "https://vm.tiktok.com/ZS95fss2Vg71w-XveMX/",
+    "tagline": "Streetwear, business and divertissement",
+    "subTagline": "+241 Z'ESPRITS • DISPONIBLE À LIBREVILLE",
+    "whatsapp": "066329505",
+    "whatsappFull": "241066329505",
+    "location": "Libreville, Gabon",
+    "manifesto": "Nous vivons dans une société qui nous classe, nous hiérarchise, nous définit. Refuser d'être prisonnier, c'est déjà affirmer quelque chose."
+  },
+  "heroImage": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=80",
+  "products": [
+    {
+      "id": 1,
+      "name": "T-Shirt Oversize 'Signature Red' (Blanc)",
+      "price": 15000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Best-Seller LBV",
+      "featured": true,
+      "image": "Gemini_Generated_Image_cezjl0cezjl0cezj.jpeg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "description": "Coton épais 240g, coupe boxy oversize. Logo frontal rouge sang et typographie glam gothique dans le dos."
+    },
+    {
+      "id": 2,
+      "name": "T-Shirt Oversize 'Shadow' (Noir)",
+      "price": 15000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Drop 01",
+      "featured": true,
+      "image": "Gemini_Generated_Image_eivpj8eivpj8eivp.jpeg",
+      "sizes": ["M", "L", "XL", "XXL"],
+      "description": "Noir profond, sérigraphie haute densité résistante aux lavages. L'essence même du streetwear gabonais."
+    },
+    {
+      "id": 3,
+      "name": "T-Shirt Crop & Street (Blanc)",
+      "price": 14000,
+      "currency": "XAF",
+      "category": "T-Shirts",
+      "badge": "Édition Limité",
+      "featured": true,
+      "image": "Gemini_Generated_Image_ado407ado407ado4.jpeg",
+      "sizes": ["S", "M", "L"],
+      "description": "Coupe urbaine polyvalente portée par nos égéries à Libreville. Finitions col côtelé renforcé."
+    },
+    {
+      "id": 4,
+      "name": "Short Streetwear (Blanc)",
+      "price": 12000,
+      "currency": "XAF",
+      "category": "Shorts",
+      "badge": "Nouveau",
+      "featured": false,
+      "image": "Gemini_Generated_Image_hiy160hiy160hiy1.jpeg",
+      "sizes": ["M", "L", "XL"],
+      "description": "Short ample aux genoux avec cordon de serrage robuste."
+    },
+    {
+      "id": 5,
+      "name": "Ensemble Duo 'Black & White'",
+      "price": 27000,
+      "currency": "XAF",
+      "category": "Packs",
+      "badge": "Offre Duo",
+      "featured": false,
+      "image": "Gemini_Generated_Image_oepvraoepvraoepv.jpeg",
+      "sizes": ["S/M", "M/L", "L/XL"],
+      "description": "Le pack complet : 1 hoodie Blanc Signature + 1 hoodie Noir Shadow à tarif préférentiel."
+    },
+    {
+      "id": 6,
+      "name": "Hoodie 'shadow, +241 Z'esprits'",
+      "price": 25000,
+      "currency": "XAF",
+      "category": "Sweats",
+      "badge": "Bientôt",
+      "featured": false,
+      "image": "Gemini_Generated_Image_eivpj8eivpj8eivp (1).jpeg",
+      "sizes": ["M", "L", "XL", "XXL"],
+      "description": "Molleton gratté ultra-confortable avec l'emblème brodé sur la poitrine."
+    }
+  ],
+  "tiktokVideos": [
+    {
+      "title": "Drop Officiel Disponible à LBV",
+      "views": "332 vues",
+      "tag": "Lookbook",
+      "cover": "inequality_society_homme.png"
+    },
+    {
+      "title": "Art School Bonjour Libreville - Le Manifeste",
+      "views": "165 vues",
+      "tag": "Culture",
+      "cover": "Gemini_Generated_Image_6d9y3s6d9y3s6d9y.jpeg"
+    },
+    {
+      "title": "Deluxe version 'Purple & Gold' Glam Vibes",
+      "views": "146 vues",
+      "tag": "Trend",
+      "cover": "Gemini_Generated_Image_eivpj8eivpj8eivp (5).jpeg"
+    },
+    {
+      "title": "241 Abonne-toi ! Freestyle & Mouvement",
+      "views": "144 vues",
+      "tag": "Danse & Challenge",
+      "cover": "Gemini_Generated_Image_4x3zo94x3zo94x3z.jpeg"
+    }
+  ]
+}
